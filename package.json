@@ -30,7 +30,7 @@
     "src"
   ],
   "dependencies": {
-    "@trueadmin/web-core": "^0.1.8"
+    "@trueadmin/web-core": "^0.1.9"
   },
   "peerDependencies": {
     "react": ">=18"
